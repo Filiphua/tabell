@@ -1,0 +1,14 @@
+table,td,th {
+    border: 1px solid black;
+ border-collapse: collapse;
+}
+
+tr:nth-child(even){
+    background-color: blue;
+}
+tr:nth-child(3) {
+    background-color: green;
+}
+tr:nth-child(5) {
+    background-color : green;
+}
